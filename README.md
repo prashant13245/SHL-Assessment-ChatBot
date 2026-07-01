@@ -263,8 +263,3 @@ Python • FastAPI • AI • Data Analytics • Web Scraping
 # 📄 License
 
 This project was created for educational and assessment purposes.
-
-<img width="1366" height="768" alt="Screenshot (142)" src="https://github.com/user-attachments/assets/6f3edf46-6c3d-4419-9fc3-2f81d43e875a" />
-<img width="1366" height="768" alt="Screenshot (143)" src="https://github.com/user-attachments/assets/be113a71-55fb-4e8d-a830-4c5b0ce3f896" />
-<img width="1366" height="768" alt="Screenshot (144)" src="https://github.com/user-attachments/assets/4723e29b-1d02-48dc-bdbc-7ca1b8bd4027" />
-<img width="1366" height="768" alt="Screenshot (145)" src="https://github.com/user-attachments/assets/1fad4ba8-8fd6-43de-968f-020f1412a773" />
